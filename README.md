@@ -11,9 +11,6 @@ An Autonomous AI Agent built using **Python, FastAPI, Google Gemini, Streamlit, 
 - 🎨 Streamlit User Interface
 - 🤖 Google Gemini 2.5 Flash Integration
 - ✅ Request Validation using Pydantic
-
-
-
 ---
 ## 🏗️ Architecture
 
